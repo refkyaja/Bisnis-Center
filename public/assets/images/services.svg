@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380" fill="none">
+
+  <!-- ── LINGKARAN DEKORATIF ────────────────────────── -->
+  <circle cx="260" cy="190" r="150" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.15)" stroke-width="2"/>
+  <circle cx="260" cy="190" r="110" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.1)" stroke-width="1.5"/>
+
+  <!-- ── KARTU 1 (kiri atas) ────────────────────────── -->
+  <rect x="70" y="70" width="140" height="120" rx="16" fill="#ffffff" opacity="0.95"/>
+  <rect x="70" y="70" width="140" height="120" rx="16" fill="none" stroke="#2c4840" stroke-width="2"/>
+  <rect x="88" y="95"  width="104" height="8" rx="4" fill="#e0ebe7"/>
+  <rect x="88" y="111" width="80"  height="8" rx="4" fill="#e0ebe7"/>
+  <rect x="88" y="127" width="90"  height="8" rx="4" fill="#e0ebe7"/>
+  <rect x="88" y="143" width="70"  height="8" rx="4" fill="#e0ebe7"/>
+  <rect x="88" y="159" width="85"  height="8" rx="4" fill="#e0ebe7"/>
+
+  <!-- ── KARTU 2 (kanan atas) ───────────────────────── -->
+  <rect x="310" y="70" width="140" height="120" rx="16" fill="#ffffff" opacity="0.95"/>
+  <rect x="310" y="70" width="140" height="120" rx="16" fill="none" stroke="#2c4840" stroke-width="2"/>
+  <rect x="328" y="95"  width="104" height="8" rx="4" fill="#e0ebe7"/>
+  <rect x="328" y="111" width="80"  height="8" rx="4" fill="#e0ebe7"/>
+  <rect x="328" y="127" width="90"  height="8" rx="4" fill="#e0ebe7"/>
+  <rect x="328" y="143" width="70"  height="8" rx="4" fill="#e0ebe7"/>
+  <rect x="328" y="159" width="85"  height="8" rx="4" fill="#e0ebe7"/>
+
+  <!-- ── KARTU 3 (kiri bawah) ───────────────────────── -->
+  <rect x="70" y="210" width="140" height="120" rx="16" fill="#ffffff" opacity="0.95"/>
+  <rect x="70" y="210" width="140" height="120" rx="16" fill="none" stroke="#2c4840" stroke-width="2"/>
+  <rect x="88" y="235"  width="104" height="8" rx="4" fill="#e0ebe7"/>
+  <rect x="88" y="251"  width="80"  height="8" rx="4" fill="#e0ebe7"/>
+  <rect x="88" y="267"  width="90"  height="8" rx="4" fill="#e0ebe7"/>
+  <rect x="88" y="283"  width="70"  height="8" rx="4" fill="#e0ebe7"/>
+  <rect x="88" y="299"  width="85"  height="8" rx="4" fill="#e0ebe7"/>
+
+  <!-- ── KARTU 4 (kanan bawah) ──────────────────────── -->
+  <rect x="310" y="210" width="140" height="120" rx="16" fill="#ffffff" opacity="0.95"/>
+  <rect x="310" y="210" width="140" height="120" rx="16" fill="none" stroke="#2c4840" stroke-width="2"/>
+  <rect x="328" y="235"  width="104" height="8" rx="4" fill="#e0ebe7"/>
+  <rect x="328" y="251"  width="80"  height="8" rx="4" fill="#e0ebe7"/>
+  <rect x="328" y="267"  width="90"  height="8" rx="4" fill="#e0ebe7"/>
+  <rect x="328" y="283"  width="70"  height="8" rx="4" fill="#e0ebe7"/>
+  <rect x="328" y="299"  width="85"  height="8" rx="4" fill="#e0ebe7"/>
+
+  <!-- ── DOT GRID DEKORATIF ──────────────────────────── -->
+  <g opacity="0.2">
+    <circle cx="460" cy="160" r="4" fill="#ffffff"/>
+    <circle cx="480" cy="160" r="4" fill="#ffffff"/>
+    <circle cx="500" cy="160" r="4" fill="#ffffff"/>
+    <circle cx="460" cy="180" r="4" fill="#ffffff"/>
+    <circle cx="480" cy="180" r="4" fill="#ffffff"/>
+    <circle cx="500" cy="180" r="4" fill="#ffffff"/>
+    <circle cx="460" cy="200" r="4" fill="#ffffff"/>
+    <circle cx="480" cy="200" r="4" fill="#ffffff"/>
+    <circle cx="500" cy="200" r="4" fill="#ffffff"/>
+  </g>
+
+</svg>

@@ -81,7 +81,7 @@
         <div class="container relative">
 
             <div class="sofa-img">
-                <img src="{{ asset('assets/images/sofa.png') }}" alt="Image" class="img-fluid">
+                <img src="{{ asset('assets/images/tas-removebg-preview.png') }}" alt="Image" class="img-fluid">
             </div>
 
             <div class="row">

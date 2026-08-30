@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 300" fill="none">
+
+  <!-- Shadow/layer bawah -->
+  <polygon points="60,110 440,95 480,185 20,200" fill="#1a3a2e" opacity="0.85"/>
+
+  <!-- Banner utama (hijau gelap) -->
+  <polygon points="30,95 450,80 490,175 10,190" fill="#2c4840"/>
+
+  <!-- Highlight atas banner -->
+  <polygon points="30,95 450,80 450,92 30,107" fill="rgba(255,255,255,0.08)"/>
+
+  <!-- Teks ABOUT US -->
+  <text x="250" y="150" text-anchor="middle" font-family="Arial Black, Arial, sans-serif"
+        font-size="62" font-weight="900" fill="#ffffff" letter-spacing="4">ABOUT US</text>
+
+</svg>

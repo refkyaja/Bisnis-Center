@@ -12,8 +12,8 @@
                 </div>
             </div>
             <div class="col-lg-7">
-                <div class="hero-img-wrap">
-                    <img src="{{ asset('assets/images/couch.png') }}" class="img-fluid">
+                <div class="hero-img-wrap" style="display: flex; justify-content: flex-end;">
+                    <img src="{{ asset('assets/images/contact-us.svg') }}" class="img-fluid" alt="Contact Us" style="max-width: 70%;">
                 </div>
             </div>
         </div>
@@ -29,10 +29,10 @@
                         <div class="col-lg-4">
                             <div class="service no-shadow align-items-center link horizontal d-flex active" data-aos="fade-left" data-aos-delay="0">
                                 <div class="service-icon color-1 mb-4">
-                                    <i class="fas fa-map-marker-alt fa-2x text-success"></i>
+                                    <i class="fas fa-map-marker-alt fa-2x"></i>
                                 </div>
                                 <div class="service-contents">
-                                    <p>Jl. Pendidikan No. 1, Lingkungan Sekolah</p>
+                                    <p>Jl. Soekarno-Hatta KM. 10, Jatisari, Kecamatan Buahbatu, Kota Bandung, Jawa Barat 40286.</p>
                                 </div>
                             </div>
                         </div>
@@ -40,7 +40,7 @@
                         <div class="col-lg-4">
                             <div class="service no-shadow align-items-center link horizontal d-flex active" data-aos="fade-left" data-aos-delay="100">
                                 <div class="service-icon color-1 mb-4">
-                                    <i class="fas fa-envelope fa-2x text-success"></i>
+                                    <i class="fas fa-envelope fa-2x"></i>
                                 </div>
                                 <div class="service-contents">
                                     <p>info@bisniscenter.com</p>
@@ -51,7 +51,7 @@
                         <div class="col-lg-4">
                             <div class="service no-shadow align-items-center link horizontal d-flex active" data-aos="fade-left" data-aos-delay="200">
                                 <div class="service-icon color-1 mb-4">
-                                    <i class="fas fa-phone-alt fa-2x text-success"></i>
+                                    <i class="fas fa-phone-alt fa-2x"></i>
                                 </div>
                                 <div class="service-contents">
                                     <p>(021) 1234-5678</p>

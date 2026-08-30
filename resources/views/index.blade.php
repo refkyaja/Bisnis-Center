@@ -13,7 +13,7 @@
             </div>
             <div class="col-lg-7">
                 <div class="hero-img-wrap">
-                    <img src="{{ asset('assets/images/couch.png') }}" class="img-fluid">
+                    <img src="{{ asset('assets/images/school-supplies.svg') }}" class="img-fluid" alt="Perlengkapan Sekolah">
                 </div>
             </div>
         </div>

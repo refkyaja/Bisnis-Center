@@ -12,8 +12,8 @@
                 </div>
             </div>
             <div class="col-lg-7">
-                <div class="hero-img-wrap">
-                    <img src="{{ asset('assets/images/couch.png') }}" class="img-fluid">
+                <div class="hero-img-wrap" style="display:flex; justify-content:flex-end; align-items:center;">
+                    <img src="{{ asset('assets/images/about-us.svg') }}" class="img-fluid" alt="About Us" style="max-width: 80%;">
                 </div>
             </div>
         </div>
@@ -79,7 +79,7 @@
     </div>
 </div>
 
-<div class="untree_co-section">
+<div class="untree_co-section" style="padding-bottom: 8rem;">
     <div class="container">
         <div class="row mb-5">
             <div class="col-lg-5 mx-auto text-center">

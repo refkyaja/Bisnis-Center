@@ -12,8 +12,8 @@
                 </div>
             </div>
             <div class="col-lg-7">
-                <div class="hero-img-wrap">
-                    <img src="{{ asset('assets/images/couch.png') }}" class="img-fluid">
+                <div class="hero-img-wrap" style="display: flex; justify-content: flex-end;">
+                    <img src="{{ asset('assets/images/services.svg') }}" class="img-fluid" alt="Services" style="max-width: 75%;">
                 </div>
             </div>
         </div>

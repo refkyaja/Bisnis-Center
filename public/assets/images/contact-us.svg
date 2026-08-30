@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380" fill="none">
+
+  <!-- ── BADAN TELEPON ───────────────────────────────── -->
+  <!-- Gagang telepon -->
+  <path d="M160 80
+           Q130 80 120 110
+           L105 160
+           Q100 180 115 195
+           L155 235
+           Q168 248 185 242
+           L210 233
+           Q225 227 228 212
+           L232 195
+           Q235 182 248 180
+           L295 175
+           Q310 173 318 185
+           L328 205
+           Q335 218 325 230
+           L310 248
+           Q297 262 305 278
+           L340 320
+           Q352 338 370 332
+           L415 315
+           Q435 308 440 288
+           L448 255
+           Q455 228 435 210
+           L370 150
+           Q352 133 330 140
+           L308 148
+           Q293 154 280 142
+           L230 95
+           Q210 78 160 80 Z"
+        fill="#3b8c8c"/>
+
+  <!-- Highlight gagang kiri atas -->
+  <path d="M160 80
+           Q130 80 120 110
+           L105 160
+           Q100 180 115 195
+           L135 215
+           Q122 198 127 178
+           L142 128
+           Q152 98 178 92
+           Z"
+        fill="rgba(255,255,255,0.15)"/>
+
+  <!-- Layar/display di tengah gagang -->
+  <rect x="230" y="155" width="95" height="65" rx="10" fill="#2c4840"/>
+  <rect x="238" y="163" width="79" height="49" rx="7" fill="#3b5d50"/>
+  <!-- garis sinyal di layar -->
+  <rect x="246" y="172" width="60" height="5" rx="2" fill="rgba(255,255,255,0.5)"/>
+  <rect x="246" y="182" width="45" height="5" rx="2" fill="rgba(255,255,255,0.3)"/>
+  <rect x="246" y="192" width="52" height="5" rx="2" fill="rgba(255,255,255,0.3)"/>
+
+  <!-- ── LINGKARAN SINYAL (kanan atas) ──────────────── -->
+  <circle cx="390" cy="90" r="55" fill="none" stroke="#3b8c8c" stroke-width="3" opacity="0.4"/>
+  <circle cx="390" cy="90" r="38" fill="none" stroke="#3b8c8c" stroke-width="3" opacity="0.55"/>
+  <circle cx="390" cy="90" r="20" fill="#3b8c8c" opacity="0.8"/>
+  <circle cx="390" cy="90" r="10" fill="#ffffff" opacity="0.6"/>
+
+  <!-- ── DOT GRID DEKORATIF ──────────────────────────── -->
+  <g opacity="0.25">
+    <circle cx="455" cy="200" r="4" fill="#ffffff"/>
+    <circle cx="475" cy="200" r="4" fill="#ffffff"/>
+    <circle cx="495" cy="200" r="4" fill="#ffffff"/>
+    <circle cx="455" cy="220" r="4" fill="#ffffff"/>
+    <circle cx="475" cy="220" r="4" fill="#ffffff"/>
+    <circle cx="495" cy="220" r="4" fill="#ffffff"/>
+    <circle cx="455" cy="240" r="4" fill="#ffffff"/>
+    <circle cx="475" cy="240" r="4" fill="#ffffff"/>
+    <circle cx="495" cy="240" r="4" fill="#ffffff"/>
+    <circle cx="455" cy="260" r="4" fill="#ffffff"/>
+    <circle cx="475" cy="260" r="4" fill="#ffffff"/>
+    <circle cx="495" cy="260" r="4" fill="#ffffff"/>
+  </g>
+
+  <!-- ── BAYANGAN BAWAH ──────────────────────────────── -->
+  <ellipse cx="270" cy="355" rx="130" ry="12" fill="rgba(0,0,0,0.12)"/>
+
+</svg>

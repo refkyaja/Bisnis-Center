@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 400" fill="none">
+
+  <!-- ── KERANJANG BELANJA ──────────────────────────── -->
+
+  <!-- Bayangan bawah -->
+  <ellipse cx="260" cy="370" rx="160" ry="18" fill="rgba(0,0,0,0.15)"/>
+
+  <!-- Badan keranjang -->
+  <path d="M90 170 L110 310 Q112 325 128 325 L392 325 Q408 325 410 310 L430 170 Z"
+        fill="#ffffff"/>
+  <path d="M90 170 L110 310 Q112 325 128 325 L392 325 Q408 325 410 310 L430 170 Z"
+        fill="none" stroke="#2c4840" stroke-width="3"/>
+
+  <!-- Garis dalam keranjang (vertikal) -->
+  <line x1="180" y1="170" x2="165" y2="325" stroke="#2c4840" stroke-width="2"/>
+  <line x1="260" y1="170" x2="260" y2="325" stroke="#2c4840" stroke-width="2"/>
+  <line x1="340" y1="170" x2="355" y2="325" stroke="#2c4840" stroke-width="2"/>
+
+  <!-- Garis dalam keranjang (horizontal) -->
+  <line x1="93"  y1="210" x2="427" y2="210" stroke="#2c4840" stroke-width="2"/>
+  <line x1="98"  y1="250" x2="422" y2="250" stroke="#2c4840" stroke-width="2"/>
+  <line x1="103" y1="290" x2="417" y2="290" stroke="#2c4840" stroke-width="2"/>
+
+  <!-- Pegangan kiri -->
+  <path d="M160 170 Q140 100 200 70 Q240 50 260 70"
+        fill="none" stroke="#2c4840" stroke-width="8" stroke-linecap="round"/>
+  <!-- Pegangan kanan -->
+  <path d="M360 170 Q380 100 320 70 Q280 50 260 70"
+        fill="none" stroke="#2c4840" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Roda kiri -->
+  <circle cx="155" cy="340" r="20" fill="#2c4840"/>
+  <circle cx="155" cy="340" r="10" fill="#ffffff"/>
+  <!-- Roda kanan -->
+  <circle cx="365" cy="340" r="20" fill="#2c4840"/>
+  <circle cx="365" cy="340" r="10" fill="#ffffff"/>
+
+  <!-- ── ISI KERANJANG (kosong) ───────────────────────── -->
+
+  <!-- ── TAG HARGA ───────────────────────────────────── -->
+  <rect x="360" y="155" width="75" height="36" rx="10" fill="#2c4840"/>
+  <polygon points="360,168 348,175 360,182" fill="#2c4840"/>
+  <text x="397" y="178" text-anchor="middle" font-family="Arial" font-size="13"
+        font-weight="bold" fill="#ffffff">SHOP</text>
+
+  <!-- ── DOT GRID DEKORATIF ──────────────────────────── -->
+  <g opacity="0.2">
+    <circle cx="460" cy="80"  r="4" fill="#ffffff"/>
+    <circle cx="480" cy="80"  r="4" fill="#ffffff"/>
+    <circle cx="500" cy="80"  r="4" fill="#ffffff"/>
+    <circle cx="460" cy="100" r="4" fill="#ffffff"/>
+    <circle cx="480" cy="100" r="4" fill="#ffffff"/>
+    <circle cx="500" cy="100" r="4" fill="#ffffff"/>
+    <circle cx="460" cy="120" r="4" fill="#ffffff"/>
+    <circle cx="480" cy="120" r="4" fill="#ffffff"/>
+    <circle cx="500" cy="120" r="4" fill="#ffffff"/>
+    <circle cx="460" cy="140" r="4" fill="#ffffff"/>
+    <circle cx="480" cy="140" r="4" fill="#ffffff"/>
+    <circle cx="500" cy="140" r="4" fill="#ffffff"/>
+  </g>
+
+</svg>

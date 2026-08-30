@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 420" fill="none">
+
+  <!-- Shadow bawah keseluruhan -->
+  <ellipse cx="260" cy="400" rx="190" ry="18" fill="rgba(0,0,0,0.15)"/>
+
+  <!-- ═══════════════════════════════════════
+       TAS SEKOLAH (tengah-kiri)
+  ════════════════════════════════════════ -->
+  <!-- Badan tas -->
+  <rect x="110" y="160" width="160" height="190" rx="18" fill="#ffffff"/>
+  <rect x="110" y="160" width="160" height="190" rx="18" fill="url(#bagShade)" opacity="0.08"/>
+
+  <!-- Tali atas tas -->
+  <path d="M155 160 Q155 125 190 120 Q225 125 225 160" stroke="#e0e0e0" stroke-width="14" stroke-linecap="round" fill="none"/>
+  <path d="M155 160 Q155 128 190 123 Q225 128 225 160" stroke="#ffffff" stroke-width="8" stroke-linecap="round" fill="none"/>
+
+  <!-- Kantong depan besar -->
+  <rect x="127" y="220" width="126" height="90" rx="12" fill="#f0f4f2"/>
+  <!-- Ritsleting kantong -->
+  <line x1="127" y1="248" x2="253" y2="248" stroke="#c8d8d2" stroke-width="3" stroke-dasharray="6 4"/>
+  <circle cx="253" cy="248" r="5" fill="#3b5d50"/>
+
+  <!-- Ritsleting atas -->
+  <line x1="127" y1="195" x2="253" y2="195" stroke="#c8d8d2" stroke-width="3" stroke-dasharray="6 4"/>
+  <circle cx="127" cy="195" r="5" fill="#3b5d50"/>
+
+  <!-- Detail jahitan samping -->
+  <line x1="130" y1="168" x2="130" y2="342" stroke="#e8eeec" stroke-width="2"/>
+  <line x1="250" y1="168" x2="250" y2="342" stroke="#e8eeec" stroke-width="2"/>
+
+  <!-- Logo/patch kecil -->
+  <rect x="163" y="258" width="54" height="36" rx="6" fill="#3b5d50" opacity="0.15"/>
+  <text x="190" y="281" text-anchor="middle" font-family="Arial" font-size="11" font-weight="bold" fill="#3b5d50" opacity="0.6">BC</text>
+
+  <!-- ═══════════════════════════════════════
+       BUKU TUMPUK (kanan)
+  ════════════════════════════════════════ -->
+  <!-- Buku bawah (merah/oranye) -->
+  <rect x="295" y="250" width="130" height="18" rx="3" fill="#e8a87c" transform="rotate(-4 295 250)"/>
+  <rect x="295" y="250" width="8" height="18" rx="2" fill="#d4845a" transform="rotate(-4 295 250)"/>
+
+  <!-- Buku tengah (biru) -->
+  <rect x="290" y="215" width="130" height="20" rx="3" fill="#7eb8d4" transform="rotate(-2 290 215)"/>
+  <rect x="290" y="215" width="8" height="20" rx="2" fill="#5a9ab8" transform="rotate(-2 290 215)"/>
+  <!-- Garis halaman -->
+  <line x1="305" y1="218" x2="415" y2="216" stroke="rgba(255,255,255,0.5)" stroke-width="2"/>
+  <line x1="305" y1="224" x2="415" y2="222" stroke="rgba(255,255,255,0.3)" stroke-width="1.5"/>
+
+  <!-- Buku atas (hijau/utama) -->
+  <rect x="286" y="168" width="132" height="56" rx="5" fill="#4b7463"/>
+  <rect x="286" y="168" width="10" height="56" rx="3" fill="#3b5d50"/>
+  <!-- Judul buku -->
+  <rect x="302" y="180" width="90" height="8" rx="2" fill="rgba(255,255,255,0.4)"/>
+  <rect x="302" y="194" width="70" height="5" rx="2" fill="rgba(255,255,255,0.25)"/>
+  <rect x="302" y="203" width="80" height="5" rx="2" fill="rgba(255,255,255,0.2)"/>
+
+  <!-- Bookmark -->
+  <rect x="368" y="162" width="10" height="26" rx="1" fill="#e8c97a"/>
+  <polygon points="368,188 373,196 378,188" fill="#e8c97a"/>
+
+  <!-- ═══════════════════════════════════════
+       PENSIL (depan, miring)
+  ════════════════════════════════════════ -->
+  <g transform="rotate(-30 220 320)">
+    <!-- Badan pensil -->
+    <rect x="190" y="305" width="16" height="110" rx="2" fill="#f5d76e"/>
+    <!-- Garis sisi pensil -->
+    <rect x="190" y="305" width="4" height="110" rx="2" fill="#e8c84a"/>
+    <rect x="202" y="305" width="4" height="110" rx="2" fill="#f0cc5a"/>
+    <!-- Ujung bawah (karet) -->
+    <rect x="190" y="395" width="16" height="12" rx="2" fill="#e88080"/>
+    <rect x="190" y="405" width="16" height="4" rx="1" fill="#c86060"/>
+    <!-- Ring logam -->
+    <rect x="190" y="390" width="16" height="7" rx="1" fill="#c0c0c0"/>
+    <!-- Ujung atas (mata pensil) -->
+    <polygon points="190,305 206,305 198,285" fill="#c8a050"/>
+    <polygon points="193,305 203,305 198,292" fill="#3a2a1a"/>
+    <circle cx="198" cy="290" r="2.5" fill="#1a1a1a"/>
+  </g>
+
+  <!-- ═══════════════════════════════════════
+       PENGGARIS (di belakang buku)
+  ════════════════════════════════════════ -->
+  <g transform="rotate(8 350 200)">
+    <rect x="320" y="140" width="18" height="140" rx="3" fill="#a8d8a8" opacity="0.9"/>
+    <!-- Lubang penggaris -->
+    <circle cx="329" cy="154" r="4" fill="white" opacity="0.7"/>
+    <!-- Garis ukuran -->
+    <line x1="325" y1="165" x2="333" y2="165" stroke="rgba(0,80,0,0.4)" stroke-width="1.5"/>
+    <line x1="326" y1="173" x2="332" y2="173" stroke="rgba(0,80,0,0.3)" stroke-width="1"/>
+    <line x1="325" y1="181" x2="333" y2="181" stroke="rgba(0,80,0,0.4)" stroke-width="1.5"/>
+    <line x1="326" y1="189" x2="332" y2="189" stroke="rgba(0,80,0,0.3)" stroke-width="1"/>
+    <line x1="325" y1="197" x2="333" y2="197" stroke="rgba(0,80,0,0.4)" stroke-width="1.5"/>
+    <line x1="326" y1="205" x2="332" y2="205" stroke="rgba(0,80,0,0.3)" stroke-width="1"/>
+    <line x1="325" y1="213" x2="333" y2="213" stroke="rgba(0,80,0,0.4)" stroke-width="1.5"/>
+    <line x1="326" y1="221" x2="332" y2="221" stroke="rgba(0,80,0,0.3)" stroke-width="1"/>
+    <line x1="325" y1="229" x2="333" y2="229" stroke="rgba(0,80,0,0.4)" stroke-width="1.5"/>
+    <line x1="326" y1="237" x2="332" y2="237" stroke="rgba(0,80,0,0.3)" stroke-width="1"/>
+    <line x1="325" y1="245" x2="333" y2="245" stroke="rgba(0,80,0,0.4)" stroke-width="1.5"/>
+    <line x1="326" y1="253" x2="332" y2="253" stroke="rgba(0,80,0,0.3)" stroke-width="1"/>
+  </g>
+
+  <!-- ═══════════════════════════════════════
+       PULPEN (kecil, di samping tas)
+  ════════════════════════════════════════ -->
+  <g transform="rotate(15 100 280)">
+    <rect x="88" y="250" width="10" height="80" rx="2" fill="#7eb8d4"/>
+    <rect x="88" y="250" width="3" height="80" rx="2" fill="#5a9ab8"/>
+    <rect x="88" y="322" width="10" height="6" rx="1" fill="#c0c0c0"/>
+    <polygon points="88,250 98,250 93,238" fill="#5a9ab8"/>
+    <circle cx="93" cy="240" r="1.5" fill="#2a4a5a"/>
+    <!-- Klip pulpen -->
+    <rect x="96" y="255" width="3" height="50" rx="1.5" fill="#4a88a8"/>
+    <circle cx="97.5" cy="303" r="3" fill="#4a88a8"/>
+  </g>
+
+  <!-- ═══════════════════════════════════════
+       GLOBE KECIL (aksesoris)
+  ════════════════════════════════════════ -->
+  <circle cx="420" cy="310" r="32" fill="#7eb8d4" opacity="0.85"/>
+  <ellipse cx="420" cy="310" rx="32" ry="12" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1.5"/>
+  <line x1="420" y1="278" x2="420" y2="342" stroke="rgba(255,255,255,0.5)" stroke-width="1.5"/>
+  <path d="M388 310 Q404 296 420 296 Q436 296 452 310" stroke="rgba(255,255,255,0.4)" stroke-width="1.5" fill="none"/>
+  <path d="M390 300 Q406 288 420 288 Q434 288 450 300" stroke="rgba(255,255,255,0.3)" stroke-width="1" fill="none"/>
+  <!-- Tiang globe -->
+  <rect x="417" y="340" width="6" height="22" rx="2" fill="#c8a050"/>
+  <rect x="408" y="360" width="24" height="6" rx="3" fill="#c8a050"/>
+  <!-- Highlight globe -->
+  <circle cx="408" cy="297" r="7" fill="rgba(255,255,255,0.2)"/>
+
+  <!-- ═══════════════════════════════════════
+       HIGHLIGHT / BAYANGAN TAS
+  ════════════════════════════════════════ -->
+  <rect x="110" y="160" width="50" height="190" rx="18" fill="rgba(255,255,255,0.08)"/>
+
+  <!-- Definisi gradien -->
+  <defs>
+    <linearGradient id="bagShade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="black"/>
+      <stop offset="100%" stop-color="white"/>
+    </linearGradient>
+  </defs>
+
+</svg>

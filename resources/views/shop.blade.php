@@ -4,10 +4,15 @@
 <div class="hero">
     <div class="container">
         <div class="row justify-content-between">
-            <div class="col-lg-6">
+            <div class="col-lg-5">
                 <div class="intro-excerpt">
                     <h1>Katalog Belanja</h1>
                     <p class="mb-4">Temukan berbagai koleksi perlengkapan sekolah berkualitas terlengkap di Bisnis Center.</p>
+                </div>
+            </div>
+            <div class="col-lg-7">
+                <div class="hero-img-wrap" style="display:flex; justify-content:flex-end;">
+                    <img src="{{ asset('assets/images/shop-cart.svg') }}" class="img-fluid" alt="Shop" style="max-width: 80%;">
                 </div>
             </div>
         </div>
@@ -44,14 +49,17 @@
         <div class="row" id="wadahProduk">
             @forelse($produks as $produk)
                 <div class="col-12 col-md-4 col-lg-3 mb-5">
-                    <a class="product-item" href="#">
-                        <img src="{{ $produk->foto ? Storage::url($produk->foto) : asset('assets/images/placeholder-alattulis.png') }}" class="img-fluid product-thumbnail" alt="{{ $produk->nama }}">
+                    <div class="product-item product-item-peek">
+                        <div class="product-img-wrap">
+                            <img src="{{ $produk->foto ? Storage::url($produk->foto) : asset('assets/images/placeholder-alattulis.png') }}" class="img-fluid product-thumbnail" alt="{{ $produk->nama }}">
+                            <!-- Icon i -->
+                            <button class="btn-info-peek" data-nama="{{ $produk->nama }}" data-stok="{{ $produk->stok }}" data-harga="Rp {{ number_format($produk->harga, 0, ',', '.') }}" data-kategori="{{ $produk->kategori }}">
+                                <i class="fas fa-info"></i>
+                            </button>
+                        </div>
                         <h3 class="product-title">{{ $produk->nama }}</h3>
                         <strong class="product-price">Rp {{ number_format($produk->harga, 0, ',', '.') }}</strong>
-                        <span class="icon-cross">
-                            <img src="{{ asset('assets/images/cross.svg') }}" class="img-fluid">
-                        </span>
-                    </a>
+                    </div>
                 </div>
             @empty
                 <div class="col-12 text-center py-5" id="pesanKosong">
@@ -59,6 +67,26 @@
                     <p>Coba kata kunci lain atau pilih kategori yang berbeda.</p>
                 </div>
             @endforelse
+        </div>
+
+        <!-- Overlay peek stok -->
+        <div id="peekOverlay" class="peek-overlay" onclick="closePeek()">
+            <div class="peek-card" onclick="event.stopPropagation()">
+                <div class="peek-img-wrap">
+                    <img id="peekImg" src="" alt="">
+                    <div class="peek-img-blur"></div>
+                </div>
+                <div class="peek-info">
+                    <h5 id="peekNama"></h5>
+                    <p class="peek-kategori" id="peekKategori"></p>
+                    <p class="peek-harga" id="peekHarga"></p>
+                    <div class="peek-stok-wrap">
+                        <span class="peek-stok-label">Stok tersedia</span>
+                        <span class="peek-stok-value" id="peekStok"></span>
+                    </div>
+                </div>
+                <button class="peek-close" onclick="closePeek()"><i class="fas fa-times"></i></button>
+            </div>
         </div>
 
     </div>
@@ -339,6 +367,53 @@
 @endsection
 
 @section('scripts')
+<script>
+// Peek stok produk - trigger: long press / hold
+let holdTimer = null;
+let holdActive = false;
+
+function openPeek(btn) {
+    const card     = btn.closest('.product-item-peek');
+    const imgSrc   = card.querySelector('.product-thumbnail').src;
+    const nama     = btn.dataset.nama;
+    const stok     = parseInt(btn.dataset.stok);
+    const harga    = btn.dataset.harga;
+    const kategori = btn.dataset.kategori;
+
+    document.getElementById('peekImg').src                  = imgSrc;
+    document.getElementById('peekNama').textContent         = nama;
+    document.getElementById('peekKategori').textContent     = kategori;
+    document.getElementById('peekHarga').textContent        = harga;
+
+    const stokEl = document.getElementById('peekStok');
+    stokEl.textContent = stok <= 0 ? 'Habis' : stok + ' pcs';
+    stokEl.className = 'peek-stok-value ' + (stok <= 0 ? 'stok-habis' : stok <= 5 ? 'stok-menipis' : 'stok-ada');
+
+    const overlay = document.getElementById('peekOverlay');
+    overlay.classList.add('active');
+    document.body.style.overflow = 'hidden';
+    holdActive = true;
+}
+
+document.querySelectorAll('.product-item-peek').forEach(card => {
+
+    const btn = card.querySelector('.btn-info-peek');
+
+    card.addEventListener('click', function() {
+        openPeek(btn);
+    });
+});
+
+function closePeek() {
+    document.getElementById('peekOverlay').classList.remove('active');
+    document.body.style.overflow = '';
+    holdActive = false;
+}
+
+document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') closePeek();
+});
+</script>
 <script>
 document.addEventListener('DOMContentLoaded', function() {
     const btnToggle = document.getElementById('btnToggleAiSidebar');
